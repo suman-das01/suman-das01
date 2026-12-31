@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="322" viewBox="0 0 960 322">
+<defs>
+<linearGradient id="bg" x2="1" y2=".7"><stop stop-color="#071a22"/><stop offset="1" stop-color="#102b36"/></linearGradient>
+<pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a2e7dc" opacity=".15"/></pattern>
+<style>.train{stroke-dasharray:10 710;animation:run 8s linear infinite;stroke-linecap:round}@keyframes run{to{stroke-dashoffset:-720}}@media(prefers-reduced-motion:reduce){.train{display:none}}</style>
+</defs>
+<rect width="960" height="322" rx="20" fill="url(#bg)"/><rect width="960" height="322" rx="20" fill="url(#p)"/>
+<rect x="30" y="32" width="166" height="42" rx="21" fill="#ffc083" opacity=".12"/>
+<text x="113" y="60" font-family="monospace" font-size="21" text-anchor="middle" fill="#ffc083" letter-spacing="2">DATA</text>
+<path d="M239 53H869" stroke="#ffc083" stroke-width="3" opacity=".6"/>
+<path class="train" style="animation-delay:-0.0s" d="M239 53H869" stroke="#fff6cc" stroke-width="6"/><circle cx="300" cy="53" r="10" stroke="#ffc083" stroke-width="3" fill="#102631"/><circle cx="300" cy="53" r="4" fill="#ffc083"/>
+<text x="300" y="96" text-anchor="middle" font-size="26" font-weight="bold" font-family="Arial,sans-serif" fill="#fff8ec">Python</text><circle cx="554" cy="53" r="10" stroke="#ffc083" stroke-width="3" fill="#102631"/><circle cx="554" cy="53" r="4" fill="#ffc083"/>
+<text x="554" y="96" text-anchor="middle" font-size="26" font-weight="bold" font-family="Arial,sans-serif" fill="#fff8ec">pandas</text><circle cx="812" cy="53" r="10" stroke="#ffc083" stroke-width="3" fill="#102631"/><circle cx="812" cy="53" r="4" fill="#ffc083"/>
+<text x="812" y="96" text-anchor="middle" font-size="26" font-weight="bold" font-family="Arial,sans-serif" fill="#fff8ec">SQL</text><rect x="30" y="131" width="166" height="42" rx="21" fill="#8ad5ff" opacity=".12"/>
+<text x="113" y="159" font-family="monospace" font-size="21" text-anchor="middle" fill="#8ad5ff" letter-spacing="2">BACKEND</text>
+<path d="M239 152H869" stroke="#8ad5ff" stroke-width="3" opacity=".6"/>
+<path class="train" style="animation-delay:-2.6s" d="M239 152H869" stroke="#fff6cc" stroke-width="6"/><circle cx="300" cy="152" r="10" stroke="#8ad5ff" stroke-width="3" fill="#102631"/><circle cx="300" cy="152" r="4" fill="#8ad5ff"/>
+<text x="300" y="195" text-anchor="middle" font-size="26" font-weight="bold" font-family="Arial,sans-serif" fill="#fff8ec">Flask</text><circle cx="554" cy="152" r="10" stroke="#8ad5ff" stroke-width="3" fill="#102631"/><circle cx="554" cy="152" r="4" fill="#8ad5ff"/>
+<text x="554" y="195" text-anchor="middle" font-size="26" font-weight="bold" font-family="Arial,sans-serif" fill="#fff8ec">Express</text><circle cx="812" cy="152" r="10" stroke="#8ad5ff" stroke-width="3" fill="#102631"/><circle cx="812" cy="152" r="4" fill="#8ad5ff"/>
+<text x="812" y="195" text-anchor="middle" font-size="26" font-weight="bold" font-family="Arial,sans-serif" fill="#fff8ec">MongoDB</text><rect x="30" y="230" width="166" height="42" rx="21" fill="#85e7ba" opacity=".12"/>
+<text x="113" y="258" font-family="monospace" font-size="21" text-anchor="middle" fill="#85e7ba" letter-spacing="2">FRONTEND</text>
+<path d="M239 251H869" stroke="#85e7ba" stroke-width="3" opacity=".6"/>
+<path class="train" style="animation-delay:-5.2s" d="M239 251H869" stroke="#fff6cc" stroke-width="6"/><circle cx="300" cy="251" r="10" stroke="#85e7ba" stroke-width="3" fill="#102631"/><circle cx="300" cy="251" r="4" fill="#85e7ba"/>
+<text x="300" y="294" text-anchor="middle" font-size="26" font-weight="bold" font-family="Arial,sans-serif" fill="#fff8ec">React</text><circle cx="554" cy="251" r="10" stroke="#85e7ba" stroke-width="3" fill="#102631"/><circle cx="554" cy="251" r="4" fill="#85e7ba"/>
+<text x="554" y="294" text-anchor="middle" font-size="26" font-weight="bold" font-family="Arial,sans-serif" fill="#fff8ec">TypeScript</text><circle cx="812" cy="251" r="10" stroke="#85e7ba" stroke-width="3" fill="#102631"/><circle cx="812" cy="251" r="4" fill="#85e7ba"/>
+<text x="812" y="294" text-anchor="middle" font-size="26" font-weight="bold" font-family="Arial,sans-serif" fill="#fff8ec">Recharts</text><path d="M869 53a49.5 49.5 0 0 1 0 99M239 152c-45 0-45 99 0 99" fill="none" stroke="#96dbda" stroke-width="3" stroke-dasharray="4 6" opacity=".65"/></svg>
