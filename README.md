@@ -1,25 +1,26 @@
-<img src="./landscape.svg" width="100%" alt="Suman Das | Machine Learning and Data Analytics" />
+<img src="./landscape.svg" width="100%" alt="Suman Das — Machine Learning and Data Analytics" />
 
-I’m **Suman**, a final-year Computer Science student specializing in AI and Machine Learning at **Brainware University**. I’m interested in how a prediction becomes something a person can use, from a customer churn estimate to a crop recommendation.
+<p align="center">
+  <a href="https://suman-das01.github.io/portfolio/"><strong>Portfolio ↗</strong></a>　 · 　
+  <a href="https://www.linkedin.com/in/suman-das-47b64b30a"><strong>LinkedIn ↗</strong></a>　 · 　
+  <a href="https://github.com/suman-das01?tab=repositories"><strong>Repositories ↗</strong></a>
+</p>
 
-[Portfolio ↗](https://suman-das01.github.io/portfolio/)　·　[All repositories ↗](https://github.com/suman-das01?tab=repositories)
+I’m **Suman**, a final-year B.Tech student at **Brainware University**, specializing in AI and machine learning. I’m interested in what happens after a model makes a prediction. Who uses it, and what decision can they make with it?
 
-## Three questions behind my projects
+## Selected projects
 
-### 01　Which customers might leave?
-[Customer Churn Prediction](https://github.com/suman-das01/Customer_Churn_Prediction) · Machine learning
+<a href="https://github.com/suman-das01/Customer_Churn_Prediction"><img src="./churn.svg" width="100%" alt="Customer Churn Prediction — predictive modeling for customer retention" /></a>
 
-The question I care about is how to catch more customers at risk while keeping false alarms manageable.
+[**Customer Churn Prediction**](https://github.com/suman-das01/Customer_Churn_Prediction) explores which customers might leave a service. The trade-off I’m interested in is how to flag more customers at risk without overwhelming a retention team with false alarms.
 
-### 02　What changed in the data?
-[NeuroCloud Analytics](https://github.com/suman-das01/neurocloud-analytics) · React · Express · MongoDB · Socket.IO
+<a href="https://github.com/suman-das01/neurocloud-analytics"><img src="./cloud.svg" width="100%" alt="NeuroCloud Analytics — real-time dashboard built with React, Express and MongoDB" /></a>
 
-A dashboard that combines real-time updates with Gemini-generated insights so users can explore changes as they happen.
+[**NeuroCloud Analytics**](https://github.com/suman-das01/neurocloud-analytics) brings live dashboard updates and Gemini-generated summaries into one view. Socket.IO pushes new data to the interface without a page refresh.
 
-### 03　What should a farmer plant?
-[AgriNexus AI](https://github.com/animesh6532/AGRINEXUS-AI) · Team project · React · TypeScript
+<a href="https://github.com/animesh6532/AGRINEXUS-AI"><img src="./agri.svg" width="100%" alt="AgriNexus AI — team project using React and TypeScript" /></a>
 
-Our team brings crop recommendations, yield estimates and irrigation guidance into one interface.
+[**AgriNexus AI**](https://github.com/animesh6532/AGRINEXUS-AI) is our team’s agriculture project. Farmers can explore what to plant, how much a crop might yield and when to irrigate.
 
 ---
 
